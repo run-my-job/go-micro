@@ -1,18 +1,9 @@
 name: Run Tests
-on:
-  push:
-    branches:
-      - "**"
-  pull_request:
-    types:
-      - opened
-      - reopened
-    branches:
-      - "**"
+on: push
 jobs:
   unittests:
     name: Unit Tests
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - uses: actions/checkout@v3
       - name: Set up Go
